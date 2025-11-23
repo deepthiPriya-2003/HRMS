@@ -11,10 +11,10 @@ const {
 
 router.use(authMiddleware);
 
-router.get('/', listEmployees);           // GET /api/employees
-router.get('/:id', getEmployee);          // GET /api/employees/:id
-router.post('/', createEmployee);         // POST /api/employees
-router.put('/:id', updateEmployee);       // PUT /api/employees/:id
-router.delete('/:id', deleteEmployee);    // DELETE /api/employees/:id
+router.get('/', listEmployees);           
+router.get('/:id', getEmployee);          
+router.post('/', createEmployee);        
+router.put('/:id', updateEmployee);       
+router.delete('/:id', deleteEmployee);    
 
 module.exports = router;

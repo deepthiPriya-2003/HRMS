@@ -4,7 +4,7 @@ const { User, Organisation } = require("../models");
 const jwt = require("jsonwebtoken");
 const bcrypt = require("bcrypt");
 
-// REGISTER ORGANISATION + ADMIN USER
+// REGISTER ORGANISATION 
 router.post("/api/auth/register", async (req, res) => {
   try {
     const { orgName, name, email, password } = req.body;

@@ -1,4 +1,4 @@
-// backend/src/controllers/employeeController.js
+
 const { Employee, Log } = require('../models');
 
 // List all employees
@@ -30,7 +30,7 @@ exports.getEmployee = async (req, res) => {
   }
 };
 
-// ✅ Create employee
+//  Create employee
 exports.createEmployee = async (req, res) => {
   try {
     const { first_name, last_name, email, phone } = req.body;

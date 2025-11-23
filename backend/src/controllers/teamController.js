@@ -1,4 +1,3 @@
-// backend/src/controllers/teamController.js
 
 exports.createTeam = async (req, res) => {
   try {

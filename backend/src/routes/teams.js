@@ -13,13 +13,13 @@ const {
 router.use(authMiddleware);
 
 // CRUD routes
-router.get('/', listTeams);           // GET /api/teams
-router.post('/', createTeam);         // POST /api/teams
-router.put('/:id', updateTeam);       // PUT /api/teams/:id
-router.delete('/:id', deleteTeam);    // DELETE /api/teams/:id
+router.get('/', listTeams);           
+router.post('/', createTeam);         
+router.put('/:id', updateTeam);       
+router.delete('/:id', deleteTeam);   
 
 // Assignment routes
-router.post('/:teamId/assign', assignEmployee);    // POST /api/teams/:teamId/assign
-router.delete('/:teamId/unassign', unassignEmployee); // DELETE /api/teams/:teamId/unassign
+router.post('/:teamId/assign', assignEmployee);    
+router.delete('/:teamId/unassign', unassignEmployee); 
 
 module.exports = router;
