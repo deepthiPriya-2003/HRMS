@@ -5,7 +5,7 @@ const jwt = require("jsonwebtoken");
 const bcrypt = require("bcrypt");
 
 // REGISTER ORGANISATION + ADMIN USER
-router.post("/register", async (req, res) => {
+router.post("/api/auth/register", async (req, res) => {
   try {
     const { orgName, name, email, password } = req.body;
 
@@ -24,11 +24,10 @@ router.post("/register", async (req, res) => {
       name,
       email,
       password: hashedPassword,
-      organisationId: organisation.id
+      organisationId: organisation.id,
     });
 
     res.status(201).json({ message: "Organisation registered successfully" });
-
   } catch (err) {
     console.error(err);
     res.status(500).json({ message: "Server error" });
@@ -36,7 +35,7 @@ router.post("/register", async (req, res) => {
 });
 
 // LOGIN
-router.post("/login", async (req, res) => {
+router.post("/api/auth/login", async (req, res) => {
   try {
     const { email, password } = req.body;
 
@@ -53,7 +52,6 @@ router.post("/login", async (req, res) => {
     );
 
     res.json({ token });
-
   } catch (err) {
     console.log(err);
     res.status(500).json({ message: "Server error" });
